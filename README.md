@@ -7,5 +7,5 @@ Hi, I'm Priyadeep. I'm learning Python and web development.
 - Web development
 
 ## Projects
-Coming soon!
+
 My Coding projects : python and web development 
